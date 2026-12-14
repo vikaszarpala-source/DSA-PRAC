@@ -1,4 +1,4 @@
-package DSA_PRAC;
+package arrays;
 
 public class reverse_an_array_1 {
     public static void main(String[] args) {
