@@ -1,13 +1,26 @@
 # Java DSA Practice
 
-Data Structures and Algorithms practice programs written in Java.
+## About
+This repository contains my Data Structures and Algorithms (DSA) practice using Java. I am solving problems to improve my programming skills, logical thinking, and problem-solving abilities.
 
-## Topics
+## Topics Covered
 - Arrays
 - Strings
-- Linked List
-- Stack & Queue
-- Sorting & Searching
+- OOP Concepts
+- Classes and Objects
+- Exception Handling
 
-## How to run
-Open in IntelliJ IDEA, then run any file inside `src`.
+## Goals
+- Improve problem-solving skills.
+- Strengthen Java programming fundamentals.
+- Prepare for technical interviews.
+- Practice coding questions regularly.
+
+## Language Used
+- Java
+
+## IDE
+- IntelliJ IDEA
+
+## Author
+Vikas Zarpala
